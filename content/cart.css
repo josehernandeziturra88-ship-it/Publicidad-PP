@@ -1,0 +1,36 @@
+.order-add, #order-bar, #order button {
+  cursor:pointer; border:0; border-radius:30px; line-height:1.2;
+  font-family:inherit; font-weight:800; font-size:15px; background:#ffe500; color:#101010;
+  padding:13px 18px;
+}
+.menu-row dd .order-add, #order section button, #order header button {
+  min-width:38px; min-height:38px; padding:5px; font-size:20px;
+}
+.menu-row dd .order-add { margin-left:9px }
+.menu-grid .menu-row { align-items:center; gap:7px }
+.menu-row dt, #order b { overflow-wrap:anywhere }
+.promo-card .order-add { background:#101010; color:#ffe500; width:100%; margin-top:20px }
+#order-bar {
+  position:fixed; z-index:1000; bottom:calc(14px + env(safe-area-inset-bottom));
+  left:50%; transform:translateX(-50%); width:min(92%,390px); padding:16px;
+  border:2px solid #111; box-shadow:0 5px 24px #0005;
+}
+body:has(#order-bar:not([hidden])) { padding-bottom:90px }
+#order {
+  width:min(94%,460px); max-height:88dvh; margin:auto; padding:22px;
+  border:0; border-radius:22px; background:#fff6dc; color:#111; font-size:15px;
+}
+#order::backdrop { background:#000a }
+#order header, #order section { display:flex; align-items:center; gap:10px; flex-wrap:wrap }
+#order header { justify-content:space-between; margin-bottom:15px; position:static; background:none; padding:0 }
+#order h2 { font-size:32px; margin:0; color:inherit }
+#order section { padding:14px 0; border-top:1px solid #1113; font-size:13px }
+#order b { width:100%; font-size:16px }
+#order section button:last-child { margin-left:auto; font-size:13px; background:none; text-decoration:underline }
+#order footer { display:block; padding:15px 0 0; border-top:2px solid; background:none; color:inherit }
+#order strong { font-size:23px }
+#order p { font-size:14px; line-height:1.45 }
+#order footer button { width:100% }
+#order .back { background:none }
+#order button:disabled { opacity:.5; cursor:default }
+#order button:focus-visible, .promo-card .order-add:focus-visible { outline:3px solid #065ba6 }
